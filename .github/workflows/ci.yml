@@ -21,7 +21,7 @@ jobs:
         os: [ubuntu-latest]
 
     steps:
-      - uses: Kesin11/actions-timeline@v3
+      - uses: Kesin11/actions-timeline@v4
 
       - name: 🛎 Checkout
         uses: actions/checkout@v7
